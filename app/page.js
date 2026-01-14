@@ -44,7 +44,7 @@ export default function Home() {
           
           <div className="flex flex-col items-center w-full sm:w-[300px] md:w-[350px] lg:w-[381px]">
             <img
-              src="/image1.png"
+              src="/image1.jpg"
               alt="Dining"
               className="w-full h-[250px] sm:h-[300px] md:h-[350px] object-cover rounded-lg shadow-md"
             />
